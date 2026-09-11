@@ -47,4 +47,4 @@ Server özü backend heartbeat göndərmir. CLI port/map/smoke-test-seconds-dən
 
 --smoke-test-seconds N prosesi vaxtlı dayandırır; bu, health endpoint deyil. Public server üçün authentication, validation, resource limit, logging və monitorinq işi ayrıca tamamlanmalıdır.
 
-[Mənbə](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/server/Scripts/ServerCore/ServerMain.cs) · [Konfiqurasiya](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Configuration) · [Əməliyyatlar](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Operations)
+[Mənbə](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/server/Scripts/ServerCore/ServerMain.cs) · [Konfiqurasiya](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Configuration) · [Əməliyyatlar](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Operations)

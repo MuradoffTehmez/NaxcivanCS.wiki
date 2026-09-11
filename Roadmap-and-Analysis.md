@@ -30,8 +30,8 @@ Bu buraxılışda kod baxışı, build/unit/E2E və sənəd yoxlamaları aparıl
 
 ## Daha ətraflı mənbələr
 
-- [PROJECT_ANALYSIS](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/PROJECT_ANALYSIS.md): komponent qiymətləndirməsi və konkret prioritetlər.
-- [KNOWN_ISSUES](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/KNOWN_ISSUES.md): 12 qeyd və kod əsaslandırması.
-- [ROADMAP](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/ROADMAP.md): mərhələ checklist-ləri.
-- [PRD](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/PRD.md): 160 bölməli məhsul hədəfi.
-- [RELEASE-0.2.2](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/RELEASE-0.2.2.md): bu buraxılışın real yoxlama nəticələri.
+- [PROJECT_ANALYSIS](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/PROJECT_ANALYSIS.md): komponent qiymətləndirməsi və konkret prioritetlər.
+- [KNOWN_ISSUES](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/KNOWN_ISSUES.md): 12 qeyd və kod əsaslandırması.
+- [ROADMAP](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/ROADMAP.md): mərhələ checklist-ləri.
+- [PRD](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/PRD.md): 160 bölməli məhsul hədəfi.
+- [RELEASE-0.2.2](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/RELEASE-0.2.2.md): bu buraxılışın real yoxlama nəticələri.

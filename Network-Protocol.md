@@ -78,4 +78,4 @@ victim:i32, attacker:i32, hitBox:u8, healthDamage:u16, killed:u8. Lethal nətic�
 
 Protocol 1 bu build-ə qoşula bilməz. Game/content string-ləri handshake-də müqayisə edilmir. Payload dəyişəndə codec round-trip, truncation, ölçü və cross-version qəbul testlərini yeniləyin.
 
-[Mənbə: PacketCodec](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/shared/NaxcivanCS.Shared/Net/PacketCodec.cs) · [SnapshotSerializer](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/shared/NaxcivanCS.Shared/Net/SnapshotSerializer.cs)
+[Mənbə: PacketCodec](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/shared/NaxcivanCS.Shared/Net/PacketCodec.cs) · [SnapshotSerializer](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/shared/NaxcivanCS.Shared/Net/SnapshotSerializer.cs)

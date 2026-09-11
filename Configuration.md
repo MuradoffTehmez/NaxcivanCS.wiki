@@ -46,7 +46,7 @@ WeaponCatalog JSON property adlarında case-insensitive, comment və trailing co
 }
 ```
 
-Bu, izahlı qısaldılmış nümunədir; mövcud JSON-u bununla əvəz edib recoilPattern və digər sahələri itirməyin. Tam mənbə [weapon_rifle_01.json](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/config/weapons/weapon_rifle_01.json)-dır.
+Bu, izahlı qısaldılmış nümunədir; mövcud JSON-u bununla əvəz edib recoilPattern və digər sahələri itirməyin. Tam mənbə [weapon_rifle_01.json](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/config/weapons/weapon_rifle_01.json)-dır.
 
 ## Dəyişiklik proseduru
 

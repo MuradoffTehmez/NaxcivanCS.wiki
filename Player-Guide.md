@@ -44,4 +44,4 @@ Qısa atəş, uzun spray, manual reload və boş şarjor reload-unu ayrı-ayrı 
 
 Örtük bu build-də hərəkət kolliziyası yaradır, lakin hitscan occlusion-u yoxdur. Buna görə divar arxasındakı vurulmanı competitive qayda kimi qəbul etməyin.
 
-[Silahlar](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Weapons) · [Damage](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Damage-and-Armor) · [Dəstək](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/SUPPORT.md)
+[Silahlar](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Weapons) · [Damage](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Damage-and-Armor) · [Dəstək](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/SUPPORT.md)

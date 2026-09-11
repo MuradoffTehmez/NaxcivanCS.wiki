@@ -42,4 +42,4 @@ Server --map NC_Qala parametrini qəbul edib loga yazır, amma həmişə eyni Bl
 
 Final asset əlavə edilərkən mənbə və istifadə icazəsi qeyd olunmalıdır. Mövcud kommersiya xəritəsinin reproduksiyası layihə IP qaydasına uyğun deyil.
 
-[Mənbə](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/shared/NaxcivanCS.Shared/Gameplay/BlockoutMap.cs) · [Assets](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/ASSETS.md)
+[Mənbə](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/shared/NaxcivanCS.Shared/Gameplay/BlockoutMap.cs) · [Assets](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/ASSETS.md)

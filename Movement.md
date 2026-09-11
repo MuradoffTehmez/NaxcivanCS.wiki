@@ -41,4 +41,4 @@ LandingSlowdown=0.72 sabiti mövcuddur, lakin cari state keçidi onu düzgün te
 
 Diaqonal hərəkət, acceleration/friction, jump, havada idarə, pitch clamp və reconciliation threshold shared testlərdə yoxlanır. Engine kolliziyası, stair/crouch keçidləri və packet-loss altında düzəliş üçün ayrıca integration/manual test lazımdır.
 
-[Mənbə](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/shared/NaxcivanCS.Shared/Gameplay/MovementSimulation.cs) · [Netcode](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Netcode)
+[Mənbə](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/shared/NaxcivanCS.Shared/Gameplay/MovementSimulation.cs) · [Netcode](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Netcode)

@@ -41,4 +41,4 @@ Backend hazırda yalnız versiya və server registry təqdim edir. Account, sess
 
 RoundController node-u cari scene lifecycle-a daxil deyil. Economy helper-ləri alış axınına bağlanmayıb. Movement/weapon config sahələrinin hamısı tətbiq edilmir. “Server authoritative” burada düzgün məsuliyyət istiqamətidir; bütün validation və anti-cheat işlərinin bitdiyi anlamına gəlmir.
 
-[Əsas arxitektura sənədi](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/ARCHITECTURE.md) · [Client](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Client) · [Server](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Dedicated-Server) · [Analiz](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Roadmap-and-Analysis)
+[Əsas arxitektura sənədi](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/ARCHITECTURE.md) · [Client](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Client) · [Server](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Dedicated-Server) · [Analiz](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Roadmap-and-Analysis)

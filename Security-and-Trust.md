@@ -24,10 +24,10 @@ Divar occlusion və friendly fire boşluqları gameplay correctness riskləridir
 
 ## Problem bildirmək
 
-Məxfi zəiflik məlumatını açıq issue-ya yazmayın. Private vulnerability reporting aktivdirsə GitHub Security kanalından istifadə edin; əks halda maintainer-dən məxfi kanal istəyin. Təfərrüat və davranış qaydası [SECURITY.md](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/SECURITY.md)-dədir.
+Məxfi zəiflik məlumatını açıq issue-ya yazmayın. Private vulnerability reporting aktivdirsə GitHub Security kanalından istifadə edin; əks halda maintainer-dən məxfi kanal istəyin. Təfərrüat və davranış qaydası [SECURITY.md](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/SECURITY.md)-dədir.
 
 ## Gələcək qəbul meyarı
 
 Serverin etibarsız input altında çökməməsi, dəyişdirilmiş client-in vaxt/ammo səlahiyyətini genişləndirə bilməməsi, heartbeat sahibinin doğrulanması və məhdudiyyətlərin real icra olunması testlə göstərilməlidir.
 
-[Analiz](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/PROJECT_ANALYSIS.md) · [Known issues](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/KNOWN_ISSUES.md)
+[Analiz](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/PROJECT_ANALYSIS.md) · [Known issues](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/KNOWN_ISSUES.md)

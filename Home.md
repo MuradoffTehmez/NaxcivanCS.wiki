@@ -13,7 +13,7 @@ Bu Wiki NaxcivanCS-in necə oynandığını, necə qurulduğunu və hazırda han
 | Proqramçı | [Development](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Development) → [Arxitektura](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Architecture) → [Client](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Client) / [Server](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Dedicated-Server) |
 | Network proqramçısı | [Protokol](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Network-Protocol) → [Prediction və lag compensation](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Netcode) |
 | Server operatoru | [Dedicated server](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Dedicated-Server) → [Konfiqurasiya](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Configuration) → [Əməliyyatlar](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Operations) |
-| Contributor | [Testlər](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Testing) → [Töhfə](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/CONTRIBUTING.md) → [Release](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Release-Workflow) |
+| Contributor | [Testlər](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Testing) → [Töhfə](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/CONTRIBUTING.md) → [Release](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Release-Workflow) |
 
 ## Məzmun xəritəsi
 
@@ -47,4 +47,4 @@ Build/game/content: 0.2.2. Git teqi: 0.2.2. Protocol: 2. Köhnə protocol client
 
 Wiki mənbəyi əsas repoda docs/wiki qovluğudur. Mənbəyə keçidlər nəşr zamanı 0.2.2 teqinə bağlanır; Wiki tarixçəsi əsas Git tarixçəsindən ayrıdır.
 
-[README](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/README.md) · [Buraxılış qeydləri](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/RELEASE-0.2.2.md) · [Məlum problemlər](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/KNOWN_ISSUES.md)
+[README](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/README.md) · [Buraxılış qeydləri](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/RELEASE-0.2.2.md) · [Məlum problemlər](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/KNOWN_ISSUES.md)

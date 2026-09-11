@@ -69,4 +69,4 @@ Array qaytarılır. Hər element heartbeat sahələri və serverin yaratdığı 
 
 Dedicated server bu endpoint-ə özü yazmır. Lokal nümunə yalnız API contract-ını sınaqdan keçirir. status/region sərbəst string olduğundan API serverin həqiqətən qoşulmağa hazır olduğunu yoxlamır.
 
-[Mənbə: endpoints](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/backend/NaxcivanCS.Backend.Api/Endpoints/ServerRegistryEndpoints.cs) · [Contracts](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/backend/NaxcivanCS.Backend.Api/Contracts/Contracts.cs) · [Operations](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Operations)
+[Mənbə: endpoints](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/backend/NaxcivanCS.Backend.Api/Endpoints/ServerRegistryEndpoints.cs) · [Contracts](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/backend/NaxcivanCS.Backend.Api/Contracts/Contracts.cs) · [Operations](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Operations)

@@ -33,4 +33,4 @@ Serverin version banner-i, silah/blok sayı, qoşulma, peer ayrılması, ERROR v
 
 Gözlənilən nəticə, faktiki nəticə və minimal təkrar addımı yazın. “İşləmir” əvəzinə “0.2.2 client localhost:27015-ə qoşulur, handshake accepted olur, 6 saniyədə snapshot=0 qalır” kimi konkret müşahidə daha faydalıdır.
 
-[Support](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/SUPPORT.md) · [Installation](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Installation) · [Known issues](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/KNOWN_ISSUES.md)
+[Support](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/SUPPORT.md) · [Installation](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Installation) · [Known issues](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/KNOWN_ISSUES.md)

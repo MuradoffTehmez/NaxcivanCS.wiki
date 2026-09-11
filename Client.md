@@ -46,4 +46,4 @@ Parser flag-dan sonrakı dəyəri axtarır, ona görə --auto-fire dəyərsiz so
 
 Tam main menu, server browser, login, scoreboard, settings, buy/inventory və chat ekranları yoxdur. Localization JSON-ları UI-yə bağlanmayıb; bəzi status mətnləri kodda sabitdir.
 
-[Mənbə](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/client/Scripts/Core/GameBootstrap.cs) · [UI və audio](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/UI-Audio-and-Localization)
+[Mənbə](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/client/Scripts/Core/GameBootstrap.cs) · [UI və audio](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/UI-Audio-and-Localization)

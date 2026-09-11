@@ -42,4 +42,4 @@ Mənbə səhifələri local .md linkləri istifadə edir. Export zamanı Wiki-da
 
 İlk növbədə docs/wiki mənbəyini redaktə edin və PR-də review edin. Wiki UI-də təcili düzəliş edilərsə eyni düzəlişi əsas repoya köçürün ki, növbəti nəşr onu geri çevirməsin.
 
-[Tam release proseduru](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/RELEASING.md) · [Changelog](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/CHANGELOG.md)
+[Tam release proseduru](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/RELEASING.md) · [Changelog](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/CHANGELOG.md)

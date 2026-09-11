@@ -42,4 +42,4 @@ Input olmayan tick-də düymələr None olur. Bu, davamlı tətikin itən input-
 
 10 oyunçuda tick vaxtı, snapshot intervalı, RTT, packet loss, reconciliation sayı və atəş event gecikməsi ölçülməlidir. 50/100/200 ms gecikmə və müxtəlif loss ssenariləri üçün sabit nəticə ayrıca qeyd olunmalıdır. Cari iki client smoke testi yalnız əsas borunun işlədiyini təsdiqləyir.
 
-[Movement](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Movement) · [Protocol](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Network-Protocol) · [Known issues](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/KNOWN_ISSUES.md)
+[Movement](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Movement) · [Protocol](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Network-Protocol) · [Known issues](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/KNOWN_ISSUES.md)

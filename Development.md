@@ -15,7 +15,7 @@
 | API | backend/.../Endpoints |
 | Test | tests/NaxcivanCS.Shared.Tests |
 
-Yollar cədvəldə qısaldılıb; tam repo strukturu [README](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/README.md)-dədir.
+Yollar cədvəldə qısaldılıb; tam repo strukturu [README](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/README.md)-dədir.
 
 ## Budaq və lokal dövrə
 
@@ -44,4 +44,4 @@ Yeni JSON sahəsi üçün onu hansı runtime metodunun oxuduğunu göstərin. �
 
 Kod formatında mövcud .editorconfig və nullable qaydaları saxlanır. CI format yoxlaması hazırda continue-on-error olduğundan format xətası ayrıca nəzərdən keçirilməlidir.
 
-[CONTRIBUTING](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/CONTRIBUTING.md) · [Testlər](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Testing) · [Release](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Release-Workflow)
+[CONTRIBUTING](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/CONTRIBUTING.md) · [Testlər](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Testing) · [Release](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Release-Workflow)

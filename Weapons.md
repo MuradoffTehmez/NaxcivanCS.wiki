@@ -55,4 +55,4 @@ Damage, armorPenetration, fireRate, magazine/reserve, reloadTime, range/falloff 
 
 Testlər cadence, ilk güllə, reload zamanı atəşin bloklanması, avtomatik reload, ammo tükənməsi, semi-auto və codec round-trip ssenarilərini əhatə edir.
 
-[Mənbə: WeaponRuntime](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/shared/NaxcivanCS.Shared/Gameplay/WeaponRuntime.cs) · [Konfiqurasiya](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Configuration) · [Damage](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Damage-and-Armor)
+[Mənbə: WeaponRuntime](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/shared/NaxcivanCS.Shared/Gameplay/WeaponRuntime.cs) · [Konfiqurasiya](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Configuration) · [Damage](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Damage-and-Armor)

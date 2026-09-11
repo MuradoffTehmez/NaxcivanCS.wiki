@@ -50,4 +50,4 @@ Casual, Deathmatch, Training və bot sistemi PRD-də planlaşdırılıb. Hazırk
 
 Tam Bomb Mode üçün iki komanda qoşulmalı, round başlamalı, alış serverdə təsdiqlənməli, bomba yalnız qanuni sahədə yerləşməli, victory və economy hesablanmalı, növbəti raund inventar/health/reset ilə başlamalıdır. Hər keçid disconnect, death və vaxt bitməsi ilə sınanmalıdır.
 
-[Roadmap](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Roadmap-and-Analysis) · [PRD](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/PRD.md)
+[Roadmap](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Roadmap-and-Analysis) · [PRD](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/PRD.md)

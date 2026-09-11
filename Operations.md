@@ -59,4 +59,4 @@ Bu əmrlə volume-lar silinmir. Production rollback üçün əvvəlki yoxlanmı�
 
 Authentication, heartbeat authorization, persistence, resource limit, crash telemetry, log retention, load test və server allocation tamamlanmalıdır. Bu sənəd production deployment sertifikasiyası deyil.
 
-[Server](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Dedicated-Server) · [API](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Backend-API) · [Məhdudiyyətlər](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/KNOWN_ISSUES.md)
+[Server](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Dedicated-Server) · [API](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Backend-API) · [Məhdudiyyətlər](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/KNOWN_ISSUES.md)

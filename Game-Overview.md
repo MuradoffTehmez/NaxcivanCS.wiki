@@ -33,4 +33,4 @@ Bu dövrə gunplay və şəbəkə təməlini sınaqdan keçirir. Qalib komandan�
 
 Şəkillər erkən prototipi göstərir. Son görünüş, audio, silah animasiyaları və oyun balansı dəyişəcək. Əsas məlum texniki problem divarların hazırkı hitscan yolunda gülləni bloklamamasıdır; ciddi taktiki örtük testi üçün əvvəl bu boşluq aradan qaldırılmalıdır.
 
-[İlk duel](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Player-Guide) · [Gələcək rejimlər](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Game-Modes-and-Economy) · [Məhsul PRD-si](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/PRD.md)
+[İlk duel](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Player-Guide) · [Gələcək rejimlər](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Game-Modes-and-Economy) · [Məhsul PRD-si](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/PRD.md)

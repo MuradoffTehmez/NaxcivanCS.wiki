@@ -47,4 +47,4 @@ Cari formul azalmadan əvvəl mövcud armor-un çatıb-çatmadığına görə ab
 
 Damage reliable mesajdır. Lethal nəticə PlayerKilled növü ilə göndərilir; server health/death/kill statistikasını dəyişir. Shooter HUD hitmarker-i bu server hadisəsinə əsaslanır. ShotFired ayrıca vizual hadisədir və unreliable gedir.
 
-[Mənbə: DamageRules](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/shared/NaxcivanCS.Shared/Constants/DamageRules.cs) · [Lag compensation](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Netcode) · [Məhdudiyyətlər](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/KNOWN_ISSUES.md)
+[Mənbə: DamageRules](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/shared/NaxcivanCS.Shared/Constants/DamageRules.cs) · [Lag compensation](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Netcode) · [Məhdudiyyətlər](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/KNOWN_ISSUES.md)

@@ -43,4 +43,4 @@ Pəncərə və HUD görünüşü, mouse capture/Esc, movement/jump/crouch/walk, 
 
 Divar occlusion, friendly fire, ammo loss recovery, respawn reconciliation, 10 client, 50–200 ms gecikmə, paket itkisi və 60 dəqiqəlik soak əsas çatışmayan yoxlamalardır.
 
-[Tam test planı](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/TESTING.md) · [Release nəticəsi](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/docs/RELEASE-0.2.2.md)
+[Tam test planı](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/TESTING.md) · [Release nəticəsi](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/docs/RELEASE-0.2.2.md)

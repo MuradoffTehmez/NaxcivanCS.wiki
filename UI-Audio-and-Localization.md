@@ -30,4 +30,4 @@ Tam remap, FOV slider, sensitivity, audio categories, contrast preset və digər
 
 Render acceptance üçün müxtəlif viewport ölçülərində HUD sərhədləri, oxunaqlıq, kursor capture/release və recoil zamanı crosshair görünüşü sınaqdan keçirilməlidir. Headless smoke testi bunları ölçmür.
 
-[Client](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Client) · [Asset qaydaları](https://github.com/MuradoffTehmez/NaxcivanCS/blob/main/ASSETS.md) · [Testlər](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Testing)
+[Client](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Client) · [Asset qaydaları](https://github.com/MuradoffTehmez/NaxcivanCS/blob/0.2.2/ASSETS.md) · [Testlər](https://github.com/MuradoffTehmez/NaxcivanCS/wiki/Testing)
